@@ -1,0 +1,20 @@
+.form_input {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form_input input {
+    font-size: 20px;
+    padding: 8px 10px;
+    border: var(--border);
+    border-radius: var(--border-radius);
+}
+
+.form_input_error {
+    color: red;
+}
+
+input.error {
+    border-color: red;
+}

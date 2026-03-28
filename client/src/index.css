@@ -1,0 +1,50 @@
+:root {
+  --border: 2px solid gray;
+  --border-radius: 10px;
+}
+
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+ height: 100%;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  height: 100vh;
+  padding: 10px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.active {
+  color: blue;
+  text-decoration: none;
+}
+
+.main_page_wrapper {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  gap: 20px;
+}
+
+.product_list_wrapper {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 10px 40px;
+  flex-wrap: wrap;
+  border: var(--border);
+  border-radius: var(--border-radius);
+  height: 100%;
+}

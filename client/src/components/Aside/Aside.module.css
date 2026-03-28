@@ -1,0 +1,22 @@
+.aside_wrapper {
+  height: 100%;
+  padding: 20px;
+  border: var(--border);
+  border-radius: var(--border-radius);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.aside_btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: var(--border-radius);
+  background-color: gainsboro;
+}
+
+.active_shop {
+  background-color: rosybrown;
+  color: white;
+}
